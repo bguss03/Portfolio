@@ -18,6 +18,7 @@ import Portfolio from "./assets/images/portfolio.png"
 // import Sertifikat from "./assets/file/Sertifikat_Dicoding.pdf"
 import SertifikatFoto from "./assets/images/Dicoding.png";
 import Figma from "./assets/images/Ui Ux.jpeg"
+import DigiFest from "./assets/images/digifest.jpg"
 // import Nexa from "./assets/images/Sertifikat Magang.jpeg"
 // import BNSP from "./assets/images/Sertifikat BNSP.jpeg"
 import Lia from "./assets/images/Sertifikat Lia.png"
@@ -140,6 +141,14 @@ export const Project = [
         ket : "This is a UI UX project that I made for the 2nd semester UAS assessment.",
         image : Figma,
         tools : ["Figma"]
+    },    
+    {
+        id : 5,
+        name : "DIGIFEST 2026",
+        ket : "The Digital Innovation Grand Festival (DIGIFEST) is a national technology festival and competition organized by HIMMATISI and DECOMUS at the University of Semarang.",
+        image : DigiFest,
+        tools : ["Typescript", "ReactJs", "Tailwindcss", "Supabase"],
+        link : "https://digifest.usm.ac.id/"
     },    
 ];
 
