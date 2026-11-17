@@ -19,9 +19,11 @@ import Portfolio from "./assets/images/portfolio.png"
 import SertifikatFoto from "./assets/images/Dicoding.png";
 import Figma from "./assets/images/Ui Ux.jpeg"
 import DigiFest from "./assets/images/digifest.jpg"
+import OTW from "./assets/images/OTW.png"
 // import Nexa from "./assets/images/Sertifikat Magang.jpeg"
 // import BNSP from "./assets/images/Sertifikat BNSP.jpeg"
 import Lia from "./assets/images/Sertifikat Lia.png"
+import apple from "./assets/images/apple.jpeg"
 
 export const Tools = [
     {
@@ -150,6 +152,13 @@ export const Project = [
         tools : ["Typescript", "ReactJs", "Tailwindcss", "Supabase"],
         link : "https://digifest.usm.ac.id/"
     },    
+    {
+        id : 6,
+        name : "OTW (On The Work)",
+        ket : "Sebuah aplikasi iOS yang membantu mahasiswa yang super sibuk mewujudkan rencana menjadi tindakan dengan cara memandu penentuan prioritas mereka secara dinamis dan menyusun jadwal yang realistis.",
+        image : OTW,
+        tools : ["SwiftUI", "SwiftData", "UserNotifications", "AVFoundation"],
+    },    
 ];
 
 export const Certificate = [
@@ -165,6 +174,13 @@ export const Certificate = [
        name : "Certificate Lia",
        ket : "Lia Language Institute Certificate.",
        image : Lia,
+        gridClass : 'md:col-span-1 md:row-span-1',
+   },
+    {
+       id : 3,
+       name : "Certificate Apple Foundation",
+       ket : "Apple foundation Certificate.",
+       image : apple,
         gridClass : 'md:col-span-1 md:row-span-1',
    },
     // {

@@ -1,6 +1,6 @@
-import Foto from "../../assets/images/Foto.jpg";
+import almet from "../../assets/images/almet.jpeg";
 import TextType from "../../assets/TextType/TextType";
-import Resume from "../../assets/file/CV_Ananda Bagus Shevchenko.pdf"
+import Resume from "../../assets/file/Resume Ananda Bagus Shevchenko.pdf"
 
 
 export default function Hero() {
@@ -29,8 +29,8 @@ export default function Hero() {
                 </div>
                 <div className="flex" data-aos='fade-up' data-aos-delay={300}>
                     <img
-                        src={Foto}
-                        alt="Foto Bagus"
+                        src={almet}
+                        alt="almet Bagus"
                         className="w-75 h-80 sm:w-80 sm:h-80 lg:w-90 lg:h-96 object-cover rounded-full shadow-2xl shadow-black dark:shadow-cyan-50"
                     />
                 </div>
