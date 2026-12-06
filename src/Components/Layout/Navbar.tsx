@@ -1,9 +1,10 @@
 import { useState, useEffect } from "react";
 import { MotionConfig, motion } from "framer-motion";
-import { NavLink } from "react-router-dom";
+import { NavLink, useLocation } from "react-router-dom";
 
 export default function Navbar() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
+    const location = useLocation();
 
     const [isDark, setIsDark] = useState(() => {
         if (typeof window !== 'undefined') { 
@@ -17,8 +18,29 @@ export default function Navbar() {
     const menuItems = [
         { name: "Home", href: "/" },
         { name: "Project", href: "/Project" },
-        { name: "Contact", href: "/Contact" },
+        { name: "About", href: "/#about" },
     ];
+
+    const isItemActive = (href: string) => {
+        if (href === "/") {
+            return location.pathname === "/" && location.hash !== "#about";
+        }
+        if (href === "/#about") {
+            return location.pathname === "/" && location.hash === "#about";
+        }
+        return location.pathname.toLowerCase() === href.toLowerCase();
+    };
+
+    const handleNavClick = (href: string, closeMobileMenu = false) => {
+        if (closeMobileMenu) {
+            setIsMenuOpen(false);
+        }
+        if (href === "/#about" && location.pathname === "/") {
+            document.getElementById("about")?.scrollIntoView({ behavior: "smooth" });
+        } else if (href === "/" && location.pathname === "/") {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+    };
 
     const defaultNavStyles = "hover:bg-[#9EC6F3] dark:hover:bg-sky-500/20 py-3 px-3 rounded-full";
     const activeNavStyles = "font-semibold bg-[#9EC6F3] dark:bg-sky-500/20 py-3 px-3 rounded-full";
@@ -62,8 +84,9 @@ export default function Navbar() {
                                 <li key={item.name} className="text-lg font-semibold italic">
                                     <NavLink
                                         to={item.href}
-                                        className={({ isActive }) =>
-                                            `dark:text-white ${isActive ? activeNavStyles : defaultNavStyles}`
+                                        onClick={() => handleNavClick(item.href)}
+                                        className={() =>
+                                            `dark:text-white ${isItemActive(item.href) ? activeNavStyles : defaultNavStyles}`
                                         }
                                     >
                                         {item.name}
@@ -108,10 +131,10 @@ export default function Navbar() {
                             <li key={item.name}>
                                 <NavLink
                                     to={item.href}
-                                    className={({ isActive }) =>
-                                        `block p-4 text-3xl font-semibold ${isActive ? 'text-[#1B56FD] dark:text-[#77BEF0]' : ''}`
+                                    className={() =>
+                                        `block p-4 text-3xl font-semibold ${isItemActive(item.href) ? 'text-[#1B56FD] dark:text-[#77BEF0]' : ''}`
                                     }
-                                    onClick={() => setIsMenuOpen(false)}
+                                    onClick={() => handleNavClick(item.href, true)}
                                 >
                                     {item.name}
                                 </NavLink>

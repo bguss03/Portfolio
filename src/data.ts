@@ -23,7 +23,8 @@ import OTW from "./assets/images/OTW.png"
 // import Nexa from "./assets/images/Sertifikat Magang.jpeg"
 // import BNSP from "./assets/images/Sertifikat BNSP.jpeg"
 import Lia from "./assets/images/Sertifikat Lia.png"
-import apple from "./assets/images/apple.jpeg"
+import apple from "./assets/images/apple.jpg"
+import CV from "./assets/images/CV.jpg"
 
 export const Tools = [
     {
@@ -116,48 +117,58 @@ export const listSkill = [
 ];
 
 export const Project = [
-    {
-        id : 1,
-        name : "Semarang tourism website",
-        ket : "This is my final project for my graduation grade.",
-        image : WebWisata,
-        tools : ["Html", "Css", "Bootstrap 5", "Javascript", "PHP"]
-    },    
-    {
-        id : 2,
-        name : "Book Shelf App",
-        ket : "This is a project from Dicoding.",
-        image : BookShelf,
-        tools : ["Html", "Css", "JavaScript"]
-    },    
+    // {
+    //     id : 1,
+    //     name : "Semarang tourism website",
+    //     ket : "This is my final project for my graduation grade.",
+    //     image : WebWisata,
+    //     tools : ["Html", "Css", "Bootstrap 5", "Javascript", "PHP"]
+    // },    
+    // {
+    //     id : 2,
+    //     name : "Book Shelf App",
+    //     ket : "This is a project from Dicoding.",
+    //     image : BookShelf,
+    //     tools : ["Html", "Css", "JavaScript"]
+    // },    
     {
         id : 3,
         name : "Personal Portfolio",
-        ket : "This is my personal portfolio website.",
+        ket : "A responsive personal portfolio web application built with React, TypeScript, Vite, and Tailwind CSS. It features dark/light mode, interactive project and certificate modals, scroll animations, and direct resume access to showcase my skills and work.",
         image : Portfolio,
-        tools : ["Typescript", "ReactJs", "Tailwindcss"]
+        tools : ["Typescript", "ReactJs", "Tailwindcss"],
+        repo : "https://github.com/bguss03/Portfolio"
     },    
-    {
-        id : 4,
-        name : "Aplication Mobile Kedai Sesawi",
-        ket : "This is a UI UX project that I made for the 2nd semester UAS assessment.",
-        image : Figma,
-        tools : ["Figma"]
-    },    
+    // {
+    //     id : 4,
+    //     name : "Aplication Mobile Kedai Sesawi",
+    //     ket : "This is a UI UX project that I made for the 2nd semester UAS assessment.",
+    //     image : Figma,
+    //     tools : ["Figma"]
+    // },    
     {
         id : 5,
         name : "DIGIFEST 2026",
         ket : "The Digital Innovation Grand Festival (DIGIFEST) is a national technology festival and competition organized by HIMMATISI and DECOMUS at the University of Semarang.",
         image : DigiFest,
         tools : ["Typescript", "ReactJs", "Tailwindcss", "Supabase"],
-        link : "https://digifest.usm.ac.id/"
+        repo : "https://github.com/bguss03/DIGIFEST2026"
     },    
     {
         id : 6,
         name : "OTW (On The Work)",
-        ket : "Sebuah aplikasi iOS yang membantu mahasiswa yang super sibuk mewujudkan rencana menjadi tindakan dengan cara memandu penentuan prioritas mereka secara dinamis dan menyusun jadwal yang realistis.",
+        ket : "An iOS application that helps busy students turn plans into action by guiding their dynamic priority-setting and realistic scheduling.",
         image : OTW,
         tools : ["SwiftUI", "SwiftData", "UserNotifications", "AVFoundation"],
+        repo : "https://github.com/bguss03/OTW-APPLE-FOUNDATION"
+    },    
+    {
+        id : 7,
+        name : "Deteksi Penyakit Daun Pisang (BananaLSD)",
+        ket : "An end-to-end Computer Vision system for classifying banana leaf diseases across 2,000 images using OpenCV preprocessing and deep learning models (Custom CNN, YOLOv8n-cls with 95.5% accuracy, and quantized MobileNetV3). Deployed as an Edge architecture with a Streamlit frontend, async FastAPI backend, SQLite logging, and automated treatment recommendations.",
+        image : CV,
+        tools : ["Python", "FastAPI", "Streamlit", "OpenCV", "TensorFlow", "ONNX Runtime", "SQLite"],
+        repo : "https://github.com/bguss03/bananalsd-leaf-classification"
     },    
 ];
 
