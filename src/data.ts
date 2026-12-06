@@ -12,12 +12,12 @@ import Skill12 from "./assets/images/MongoDB.png";
 import Skill13 from "./assets/images/ts-logo-512.png";
 import Tools1 from "./assets/images/vscode.png"
 import Tools2 from "./assets/images/docker.png";
-import WebWisata from "./assets/images/WebWisata.jpeg"
-import BookShelf from "./assets/images/BookShelfApp.png"
+// import WebWisata from "./assets/images/WebWisata.jpeg"
+// import BookShelf from "./assets/images/BookShelfApp.png"
 import Portfolio from "./assets/images/portfolio.png"
 // import Sertifikat from "./assets/file/Sertifikat_Dicoding.pdf"
 import SertifikatFoto from "./assets/images/Dicoding.png";
-import Figma from "./assets/images/Ui Ux.jpeg"
+// import Figma from "./assets/images/Ui Ux.jpeg"
 import DigiFest from "./assets/images/digifest.jpg"
 import OTW from "./assets/images/OTW.png"
 // import Nexa from "./assets/images/Sertifikat Magang.jpeg"

@@ -17,7 +17,6 @@ interface TextTypeProps {
   pauseDuration?: number;
   deletingSpeed?: number;
   loop?: boolean;
-  textColors?: string[];
   variableSpeed?: { min: number; max: number };
   onSentenceComplete?: (sentence: string, index: number) => void;
   startOnVisible?: boolean;
@@ -38,7 +37,6 @@ const TextType = ({
   cursorCharacter = "|",
   cursorClassName = "",
   cursorBlinkDuration = 0.5,
-  textColors = [],
   variableSpeed,
   onSentenceComplete,
   startOnVisible = false,
@@ -54,12 +52,6 @@ const TextType = ({
   const containerRef = useRef<HTMLElement>(null);
 
   const textArray = Array.isArray(text) ? text : [text];
-
-  const getRandomSpeed = () => {
-    if (!variableSpeed) return typingSpeed;
-    const { min, max } = variableSpeed;
-    return Math.random() * (max - min) + min;
-  };
 
   useEffect(() => {
     if (!startOnVisible || !containerRef.current) return;
@@ -96,6 +88,12 @@ const TextType = ({
     if (!isVisible) return;
 
     let timeout: ReturnType<typeof setTimeout>;
+
+    const getRandomSpeed = () => {
+      if (!variableSpeed) return typingSpeed;
+      const { min, max } = variableSpeed;
+      return Math.random() * (max - min) + min;
+    };
 
     const currentText = textArray[currentTextIndex];
     const processedText = reverseMode
